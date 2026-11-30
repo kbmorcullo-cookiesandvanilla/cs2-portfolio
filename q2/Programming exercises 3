@@ -19,3 +19,22 @@ print(supplies)
 print("Total Supplies:", len(supplies))
 
 #2
+print("Classroom Attendance Counter")
+
+attendance = ["Present", "Absent", "Present", "Present", "Absent", "Present"]
+
+student = 1
+for status in attendance:
+    print("Student", student, end=": ")
+    print(status)
+    student = student + 1
+
+present = attendance.count("Present")
+absent = attendance.count("Absent")
+total = len(attendance)
+
+print()
+print("Attendance Summary")
+print("Total Students:", total)
+print("Present:", present)
+print("Absent:", absent)
