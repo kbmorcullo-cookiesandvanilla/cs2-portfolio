@@ -1,0 +1,21 @@
+#1
+print("Science Club Supply Organizer")
+supplies = ["Glue", "Scissors", "Paper"]
+print("")
+print("Original Supplies:")
+print(supplies)
+print("")
+supplies.append("Tape")
+print("After Adding Tape:")
+print(supplies)
+supplies.insert(1, "Markers")
+print("")
+print("After Inserting Markers:")
+print(supplies)
+supplies.remove("Glue")
+print("")
+print("After Removing Glue:")
+print(supplies)
+print("Total Supplies:", len(supplies))
+
+#2
